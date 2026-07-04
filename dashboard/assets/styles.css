@@ -1,0 +1,168 @@
+/* =============================================================
+   DeepWatch-Pro — dashboard/assets/styles.css
+   DeepWatch X Enterprise Theme v3 — Glassmorphism Upgrade
+   ============================================================= */
+
+html, body, [class*="css"] {
+    background: #0B1220;
+    color: #F8FAFC;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.main {
+    background:
+        radial-gradient(circle at 15% 0%, rgba(59,130,246,0.10), transparent 40%),
+        radial-gradient(circle at 85% 15%, rgba(34,197,94,0.08), transparent 35%),
+        #0B1220;
+}
+
+.hero {
+    background: linear-gradient(135deg, rgba(17,24,39,0.75), rgba(30,41,59,0.75));
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    padding: 30px 34px;
+    border-radius: 18px;
+    border: 1px solid rgba(59,130,246,0.25);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.04);
+    margin-bottom: 25px;
+    animation: fadeInDown 0.5s ease-out;
+}
+
+.hero h1 {
+    background: linear-gradient(90deg, #F8FAFC, #93C5FD);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 0.5px;
+}
+
+h1, h2, h3 {
+    color: white;
+}
+
+section[data-testid="stSidebar"] {
+    background: rgba(17,24,39,0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(43,58,85,0.7);
+}
+
+div[data-testid="metric-container"] {
+    background: rgba(24,34,53,0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(43,58,85,0.8);
+    border-radius: 14px;
+    padding: 15px;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+div[data-testid="metric-container"]:hover {
+    transform: translateY(-2px);
+    border-color: rgba(59,130,246,0.5);
+    box-shadow: 0 6px 20px rgba(59,130,246,0.15);
+}
+
+.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid rgba(59,130,246,0.35);
+    background: rgba(59,130,246,0.12);
+    color: #F8FAFC;
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+}
+
+.stButton > button:hover {
+    background: rgba(59,130,246,0.25);
+    border-color: rgba(59,130,246,0.7);
+    transform: translateY(-1px);
+}
+
+.stButton > button:active {
+    transform: translateY(0);
+}
+
+thead tr th {
+    background: rgba(24,34,53,0.85);
+    color: #F8FAFC;
+}
+
+tbody tr {
+    background: rgba(17,24,39,0.6);
+}
+
+div[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(43,58,85,0.6);
+}
+
+.footer {
+    color: #94A3B8;
+    text-align: center;
+    padding: 24px 20px 10px 20px;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(43,58,85,0.5);
+    margin-top: 20px;
+}
+
+.online {
+    color: #22C55E;
+    font-weight: 600;
+    text-shadow: 0 0 8px rgba(34,197,94,0.5);
+}
+
+.warning {
+    color: #F59E0B;
+    font-weight: 600;
+    text-shadow: 0 0 8px rgba(245,158,11,0.4);
+}
+
+.danger {
+    color: #EF4444;
+    font-weight: 600;
+    text-shadow: 0 0 8px rgba(239,68,68,0.4);
+    animation: pulseDanger 2s ease-in-out infinite;
+}
+
+.primary {
+    color: #3B82F6;
+    font-weight: 600;
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseDanger {
+    0%, 100% { opacity: 1; }
+    50%      { opacity: 0.55; }
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B1220;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #2B3A55;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3B82F6;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px;
+    }
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+}
